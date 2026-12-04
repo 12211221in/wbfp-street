@@ -1,28 +1,28 @@
 {
- "updated_utc": "2026-12-03 16:07",
- "day": "2026-12-03",
+ "updated_utc": "2026-12-04 09:02",
+ "day": "2026-12-04",
  "mode": "practice",
  "started": "2026-10-07",
- "days": 41,
- "total_value": 93691.02,
+ "days": 42,
+ "total_value": 93721.25,
  "bots": [
   {
    "id": "core",
    "name": "Core (50% SPY, 50% QQQ, held)",
-   "value": 37215.7,
-   "share": 0.3972,
+   "value": 37172.15,
+   "share": 0.3966,
    "cash": 800.02,
-   "return": -0.06963,
+   "return": -0.07072,
    "worst_drop": -0.14476,
-   "day_change": 0.00349,
+   "day_change": -0.00117,
    "holdings": {
     "QQQ": {
      "shares": 26.244304,
-     "value": 17685.77
+     "value": 17635.38
     },
     "SPY": {
      "shares": 25.346642,
-     "value": 18729.9
+     "value": 18736.74
     }
    },
    "traded_today": false
@@ -30,12 +30,12 @@
   {
    "id": "trend",
    "name": "Trend (SPY and QQQ, 200-day filter)",
-   "value": 13756.29,
+   "value": 13758.86,
    "share": 0.1468,
    "cash": 6732.58,
-   "return": -0.08294,
+   "return": -0.08277,
    "worst_drop": -0.15859,
-   "day_change": 0.0036,
+   "day_change": 0.00019,
    "holdings": {
     "QQQ": {
      "shares": 0.0,
@@ -43,16 +43,16 @@
     },
     "SPY": {
      "shares": 9.504991,
-     "value": 7023.71
+     "value": 7026.28
     }
    },
-   "traded_today": true
+   "traded_today": false
   },
   {
    "id": "dip",
    "name": "Dip buyer (RSI on SPY, QQQ, AAPL)",
    "value": 14838.49,
-   "share": 0.1584,
+   "share": 0.1583,
    "cash": 14838.49,
    "return": -0.0108,
    "worst_drop": -0.02732,
@@ -63,49 +63,49 @@
   {
    "id": "rotation",
    "name": "Rotation (top 3 of 19 ETFs)",
-   "value": 13214.07,
-   "share": 0.141,
+   "value": 13282.86,
+   "share": 0.1417,
    "cash": 88.62,
-   "return": -0.11909,
+   "return": -0.1145,
    "worst_drop": -0.17441,
-   "day_change": 0.00478,
+   "day_change": 0.00521,
    "holdings": {
     "QQQ": {
      "shares": -2e-06,
      "value": -0.0
     },
-    "XLV": {
-     "shares": 24.764375,
-     "value": 4492.26
-    },
     "XLF": {
      "shares": 76.535415,
-     "value": 4316.6
+     "value": 4331.14
     },
     "XLP": {
      "shares": 47.383067,
-     "value": 4316.6
+     "value": 4343.61
+    },
+    "XLV": {
+     "shares": 24.764375,
+     "value": 4519.5
     }
    },
-   "traded_today": true
+   "traded_today": false
   },
   {
    "id": "balanced",
    "name": "Balanced (60% SPY, 40% bonds)",
-   "value": 14666.47,
+   "value": 14668.89,
    "share": 0.1565,
    "cash": 300.01,
-   "return": -0.02226,
+   "return": -0.0221,
    "worst_drop": -0.05625,
-   "day_change": -0.00066,
+   "day_change": 0.00016,
    "holdings": {
     "IEF": {
      "shares": 65.722226,
-     "value": 5938.0
+     "value": 5937.35
     },
     "SPY": {
      "shares": 11.405989,
-     "value": 8428.46
+     "value": 8431.54
     }
    },
    "traded_today": false
@@ -114,7 +114,7 @@
  "benchmark": {
   "id": "spy",
   "name": "SPY buy and hold",
-  "return": -0.04934,
+  "return": -0.04899,
   "worst_drop": -0.10938
  },
  "recent": [
@@ -436,7 +436,8 @@
    "2026-11-27",
    "2026-11-30",
    "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ],
   "core": [
    1.0,
@@ -479,7 +480,8 @@
    0.9085,
    0.91611,
    0.92713,
-   0.93037
+   0.93037,
+   0.92928
   ],
   "trend": [
    1.0,
@@ -522,7 +524,8 @@
    0.89497,
    0.90265,
    0.91377,
-   0.91706
+   0.91706,
+   0.91723
   ],
   "dip": [
    1.0,
@@ -549,6 +552,7 @@
    0.97725,
    0.98111,
    0.99209,
+   0.98921,
    0.98921,
    0.98921,
    0.98921,
@@ -608,7 +612,8 @@
    0.86691,
    0.87033,
    0.87672,
-   0.88091
+   0.88091,
+   0.8855
   ],
   "balanced": [
    1.0,
@@ -651,7 +656,8 @@
    0.97546,
    0.97878,
    0.97838,
-   0.97774
+   0.97774,
+   0.9779
   ],
   "spy": [
    1.0,
@@ -694,7 +700,8 @@
    0.93703,
    0.94294,
    0.95049,
-   0.95066
+   0.95066,
+   0.95101
   ]
  }
 }
